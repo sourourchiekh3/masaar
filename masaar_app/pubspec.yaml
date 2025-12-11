@@ -1,0 +1,65 @@
+name: masaar_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.9.0
+  flutter_secure_storage: ^9.2.4
+  flutter_dotenv: ^6.0.0
+  url_launcher: ^6.3.2
+  provider: ^6.1.5+1
+  font_awesome_flutter: ^10.12.0
+  http: ^1.5.0
+  fl_chart: ^1.1.1
+  intl: ^0.20.2
+  shared_preferences: ^2.5.3
+  flutter_paytabs_bridge: ^2.7.2
+  video_player: ^2.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_native_splash: ^2.4.1   # ✅ le package se met ici
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/logo.png
+    - assets/onaboarding/female.png
+    - assets/onaboarding/male.png
+    - assets/people/female_alt.png
+    - assets/people/female_target.png
+    - assets/goals/goal_weight_loss_female.png
+    - assets/goals/goal_build_muscle_female.png
+    - assets/goals/goal_tone_up.png
+    - assets/goals/goal_weight_loss_male.png
+    - assets/goals/goal_build_muscle_male.png
+    - assets/goals/goal_stay_fit.png
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+
+# ⬇️ La configuration DOIT être au niveau racine (pas sous `flutter:`)
+flutter_native_splash:
+  color: "#F2F0ED"
+  image: assets/logo.png
+  android_12:
+    color: "#F2F0ED"
+    image: assets/logo.png

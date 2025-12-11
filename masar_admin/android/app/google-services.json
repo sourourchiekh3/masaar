@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "404973624421",
+    "project_id": "masaar-ee729",
+    "storage_bucket": "masaar-ee729.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:404973624421:android:452f9c01d9b89a8ccd3a8c",
+        "android_client_info": {
+          "package_name": "com.example.masar_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgW_z0CCEgTBvTdW3WRfVG215N4K2u_l0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
