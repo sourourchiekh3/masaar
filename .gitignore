@@ -1,40 +1,14 @@
-# Flutter app
-masaar_app/.dart_tool/
-masaar_app/.idea/
-masaar_app/.flutter-plugins*
-masaar_app/build/
-masaar_app/ios/Pods/
-masaar_app/macos/Pods/
+# Secrets
+**/.env
+**/firebase-service-account*.json
 
-# Node / backend
-masar_backend/node_modules/
-masar_backend/.env
-masar_backend/.vscode/
-masar_backend/.DS_Store
-masar_backend/firebase-service-account.json*
+# Node
+**/node_modules/
 
-# Admin (لو فيه نفس الحاجات)
-masar_admin/node_modules/
-masar_admin/.env
-masar_admin/.vscode/
-
-# عامة
-.DS_Store
-# Android Studio / IntelliJ
-*.iml
-# Flutter admin app
-masar_admin/.dart_tool/
-masar_admin/build/
-masar_admin/.idea/
-masar_admin/.flutter-plugins*
-masar_admin/.flutter-plugins-dependencies
-
-# Flutter user app
-masaar_app/.dart_tool/
-masaar_app/build/
-masaar_app/.idea/
-masaar_app/.flutter-plugins*
-masaar_app/.flutter-plugins-dependencies
-
-# عام
-*.iml
+# Flutter
+**/.dart_tool/
+**/build/
+**/.idea/
+**/*.iml
+**/.flutter-plugins*
+**/.flutter-plugins-dependencies
